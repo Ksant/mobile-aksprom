@@ -1,0 +1,46 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# env
+.env
+.env.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# editor
+.DS_Store
+.vscode/
+
+# local data
+.data/
+
+# reports
+lighthouse-report.json
+coverage/
+
+# security & secrets
+*.pem
+*.key
+*.crt
+.env.production
+.env.staging
+credentials.json
+config.json
+
+# database
+*.db
+*.sqlite
+*.sqlite3
+logs/
+
+# temporary files
+*.tmp
+*.temp
+.cache/
