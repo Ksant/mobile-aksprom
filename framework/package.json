@@ -8,7 +8,7 @@
     "dev:local": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint . --max-warnings 0",
     "type-check": "tsc --noEmit",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -22,7 +22,7 @@
     "prisma:studio": "prisma studio",
     "prisma:seed": "tsx prisma/seed.ts",
     "prp:run": "tsx PRPs/scripts/prp_runner.ts",
-    "inngest:dev": "inngest dev",
+    "inngest:dev": "npx inngest-cli@latest dev",
     "lighthouse": "lighthouse http://localhost:3000 --output=json --output-path=./lighthouse-report.json"
   },
   "dependencies": {
@@ -77,8 +77,8 @@
     "zustand": "^5.0.0"
   },
   "devDependencies": {
-    "vite-tsconfig-paths": "^4.3.2",
-    "@inngest/cli": "^0.4.5",
+    "@eslint/eslintrc": "^3.3.3",
+    "@eslint/js": "^9.39.1",
     "@playwright/test": "^1.47.0",
     "@testing-library/react": "^16.0.1",
     "@types/bcryptjs": "^2.4.6",
@@ -92,6 +92,8 @@
     "dotenv-cli": "^10.0.0",
     "eslint": "^9.9.1",
     "eslint-config-next": "16.0.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
     "lighthouse": "^12.2.1",
     "postcss": "^8.4.45",
     "prettier": "^3.3.3",
@@ -101,6 +103,8 @@
     "tailwindcss-animate": "^1.0.7",
     "tsx": "^4.19.0",
     "typescript": "^5.5.4",
+    "typescript-eslint": "^8.48.1",
+    "vite-tsconfig-paths": "^4.3.2",
     "vitest": "^2.0.5"
   },
   "prisma": {
